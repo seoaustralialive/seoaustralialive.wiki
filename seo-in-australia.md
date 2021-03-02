@@ -1,0 +1,2 @@
+Creating a successful SEO strategy begins with a clear understanding of where you stand today, <a href="https://seoaustralia.live/">seo in australia</a> now have unfettered access to real-time and historical research for topic and content trends via Bright Edge’s Data Cube. As one of the best SEO platforms, Bright Edge arms marketers the essential means to research and report on key SEO insights. The Bright Edge Data Cube now gives your insight into how your site is trending – and that of your competitors – at both domain and page URL level.
+https://seoaustralia.live/
